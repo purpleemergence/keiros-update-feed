@@ -1,6 +1,6 @@
 {
-  "version": "0.18.0",
+  "version": "0.19.0",
   "url": "https://github.com/purpleemergence/keiros-update-feed/releases/download/keiros-latest/keiros.apk",
-  "sha256": "095f008b39f598df1f40bd8c4177feb72bacdb6019669bde1b55214c5bcac83c",
-  "notes": "Mise à jour Keiros 0.18.0 disponible directement dans l’application."
+  "sha256": "32b4d26e1ca15b621bbe3afe1f49eecb577e9289f45765d93067472c5a8ef4c0",
+  "notes": "Mise à jour Keiros 0.19.0 disponible directement dans l’application."
 }
